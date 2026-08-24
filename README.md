@@ -1,2 +1,3 @@
 Repositório para disciplina: F 056 - Tópicos De Física Computacional VI
-Aqui estarão todas as atividades realizadas na matéria pelo aluno Pedro Silva
+Aqui estará o exercício 1 do aluno Pedro Silva (RA: 212389).
+Faremos um pequeno relatório contendo três conceitos relacionados à disciplina, referênciando via BibTeX e compilando através de um Makefile.
